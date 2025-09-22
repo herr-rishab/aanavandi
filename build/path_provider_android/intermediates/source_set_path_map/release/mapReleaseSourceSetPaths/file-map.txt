@@ -1,0 +1,27 @@
+io.flutter.plugins.pathprovider.path_provider_android-lifecycle-runtime-2.7.0-0 /Users/rishab/.gradle/caches/8.12/transforms/0355db476aeeddf00b0e89abf1f66481/transformed/lifecycle-runtime-2.7.0/res
+io.flutter.plugins.pathprovider.path_provider_android-jetified-lifecycle-livedata-core-ktx-2.7.0-1 /Users/rishab/.gradle/caches/8.12/transforms/218bb48153cc2494d0ab7945c64623cd/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/res
+io.flutter.plugins.pathprovider.path_provider_android-jetified-startup-runtime-1.1.1-2 /Users/rishab/.gradle/caches/8.12/transforms/2ba2d562a77ffb4d04efdd01fd71a6ee/transformed/jetified-startup-runtime-1.1.1/res
+io.flutter.plugins.pathprovider.path_provider_android-core-1.13.1-3 /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/res
+io.flutter.plugins.pathprovider.path_provider_android-lifecycle-viewmodel-2.7.0-4 /Users/rishab/.gradle/caches/8.12/transforms/38c83050b23d9b6c0459ca8825a285bb/transformed/lifecycle-viewmodel-2.7.0/res
+io.flutter.plugins.pathprovider.path_provider_android-jetified-window-1.2.0-5 /Users/rishab/.gradle/caches/8.12/transforms/427dcc372ca21558c02146db5909e9df/transformed/jetified-window-1.2.0/res
+io.flutter.plugins.pathprovider.path_provider_android-jetified-lifecycle-viewmodel-savedstate-2.7.0-6 /Users/rishab/.gradle/caches/8.12/transforms/446ec577527e9cef75bf7a01b79958c2/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/res
+io.flutter.plugins.pathprovider.path_provider_android-jetified-activity-1.8.1-7 /Users/rishab/.gradle/caches/8.12/transforms/47b0e5820460140537a4b8d42694ced1/transformed/jetified-activity-1.8.1/res
+io.flutter.plugins.pathprovider.path_provider_android-jetified-profileinstaller-1.3.1-8 /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/res
+io.flutter.plugins.pathprovider.path_provider_android-lifecycle-livedata-2.7.0-9 /Users/rishab/.gradle/caches/8.12/transforms/5a099b0a3cb9a26a1b62ea2f946f5001/transformed/lifecycle-livedata-2.7.0/res
+io.flutter.plugins.pathprovider.path_provider_android-jetified-window-java-1.2.0-10 /Users/rishab/.gradle/caches/8.12/transforms/6a3d5f009f648f4dd7d045955afea57a/transformed/jetified-window-java-1.2.0/res
+io.flutter.plugins.pathprovider.path_provider_android-jetified-annotation-experimental-1.4.0-11 /Users/rishab/.gradle/caches/8.12/transforms/8857186c83b0e93a89e203a17f1ca7be/transformed/jetified-annotation-experimental-1.4.0/res
+io.flutter.plugins.pathprovider.path_provider_android-jetified-lifecycle-process-2.7.0-12 /Users/rishab/.gradle/caches/8.12/transforms/9059850c920a8532e5edcf18c31383cd/transformed/jetified-lifecycle-process-2.7.0/res
+io.flutter.plugins.pathprovider.path_provider_android-jetified-core-1.0.0-13 /Users/rishab/.gradle/caches/8.12/transforms/90bc80b427b7f740fee1a02c102b15dc/transformed/jetified-core-1.0.0/res
+io.flutter.plugins.pathprovider.path_provider_android-fragment-1.7.1-14 /Users/rishab/.gradle/caches/8.12/transforms/b0c0ee43759d55d4182c1a5b64a4bdc8/transformed/fragment-1.7.1/res
+io.flutter.plugins.pathprovider.path_provider_android-lifecycle-livedata-core-2.7.0-15 /Users/rishab/.gradle/caches/8.12/transforms/b50b66dae1fe5a3ed19e0159374bbe9a/transformed/lifecycle-livedata-core-2.7.0/res
+io.flutter.plugins.pathprovider.path_provider_android-core-runtime-2.2.0-16 /Users/rishab/.gradle/caches/8.12/transforms/cd61d9c5ddb49112832a47d8e78114a2/transformed/core-runtime-2.2.0/res
+io.flutter.plugins.pathprovider.path_provider_android-jetified-savedstate-1.2.1-17 /Users/rishab/.gradle/caches/8.12/transforms/d7d94540c4d6a9a5a951d296dfca1df1/transformed/jetified-savedstate-1.2.1/res
+io.flutter.plugins.pathprovider.path_provider_android-jetified-core-ktx-1.13.1-18 /Users/rishab/.gradle/caches/8.12/transforms/deddac48c31a9a01d8d260441c889144/transformed/jetified-core-ktx-1.13.1/res
+io.flutter.plugins.pathprovider.path_provider_android-jetified-tracing-1.2.0-19 /Users/rishab/.gradle/caches/8.12/transforms/ebf21d0ca1b7525b7e2cfb369dc046cf/transformed/jetified-tracing-1.2.0/res
+io.flutter.plugins.pathprovider.path_provider_android-main-20 /Users/rishab/.pub-cache/hosted/pub.dev/path_provider_android-2.2.10/android/src/main/res
+io.flutter.plugins.pathprovider.path_provider_android-release-21 /Users/rishab/.pub-cache/hosted/pub.dev/path_provider_android-2.2.10/android/src/release/res
+io.flutter.plugins.pathprovider.path_provider_android-pngs-22 /Users/rishab/Downloads/aanavandi 6/build/path_provider_android/generated/res/pngs/release
+io.flutter.plugins.pathprovider.path_provider_android-resValues-23 /Users/rishab/Downloads/aanavandi 6/build/path_provider_android/generated/res/resValues/release
+io.flutter.plugins.pathprovider.path_provider_android-mergeReleaseResources-24 /Users/rishab/Downloads/aanavandi 6/build/path_provider_android/intermediates/incremental/release/mergeReleaseResources/merged.dir
+io.flutter.plugins.pathprovider.path_provider_android-mergeReleaseResources-25 /Users/rishab/Downloads/aanavandi 6/build/path_provider_android/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+io.flutter.plugins.pathprovider.path_provider_android-release-26 /Users/rishab/Downloads/aanavandi 6/build/path_provider_android/intermediates/merged_res/release/mergeReleaseResources

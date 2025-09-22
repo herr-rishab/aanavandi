@@ -1,0 +1,890 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:1:1-65:12
+INJECTED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:1:1-65:12
+INJECTED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:1:1-65:12
+INJECTED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:1:1-65:12
+MERGED from [:google_mobile_ads] /Users/rishab/Downloads/aanavandi 6/build/google_mobile_ads/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:2:1-15:12
+MERGED from [:path_provider_android] /Users/rishab/Downloads/aanavandi 6/build/path_provider_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:shared_preferences_android] /Users/rishab/Downloads/aanavandi 6/build/shared_preferences_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:sqflite] /Users/rishab/Downloads/aanavandi 6/build/sqflite/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:url_launcher_android] /Users/rishab/Downloads/aanavandi 6/build/url_launcher_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:2:1-14:12
+MERGED from [:webview_flutter_android] /Users/rishab/Downloads/aanavandi 6/build/webview_flutter_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-ads:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/18b06a53d4a09cab6e47b355099123fe/transformed/jetified-play-services-ads-24.1.0/AndroidManifest.xml:17:1-25:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/rishab/.gradle/caches/8.12/transforms/994b732f81ae25294f74d9aa9f684747/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.preference:preference:1.2.1] /Users/rishab/.gradle/caches/8.12/transforms/1835880de2c1d24ca3e1a6479813cb6a/transformed/preference-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:17:1-115:12
+MERGED from [androidx.browser:browser:1.8.0] /Users/rishab/.gradle/caches/8.12/transforms/f1fa48d1ee44c21324d43801f9370a3a/transformed/browser-1.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.webkit:webkit:1.14.0] /Users/rishab/.gradle/caches/8.12/transforms/ee9e78da340cbdb33ed3d48d5a0c585a/transformed/webkit-1.14.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.ump:user-messaging-platform:3.2.0] /Users/rishab/.gradle/caches/8.12/transforms/b023d1db5764f28c862b81158e2ddf87/transformed/jetified-user-messaging-platform-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-ads-base:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/9eed6593084602e3925e4d28b8bac1ce/transformed/jetified-play-services-ads-base-24.1.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/637bb9b6769570717361d3ac9d135592/transformed/jetified-play-services-ads-identifier-18.0.0/AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] /Users/rishab/.gradle/caches/8.12/transforms/b06ad9145e37458443798b40ea97695e/transformed/jetified-play-services-appset-16.0.1/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-base:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/d9a3530e594b774691fba01ed64e8704/transformed/jetified-play-services-base-18.0.0/AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/rishab/.gradle/caches/8.12/transforms/935372e52e4b8ca52af20df9f3e54032/transformed/jetified-play-services-tasks-18.2.0/AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/adedcdf14fc2ab68dd217e5db8bf6daa/transformed/jetified-play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:17:1-28:12
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/a86e0bdb89f1293ecfb569beb6ed7418/transformed/jetified-play-services-measurement-base-20.1.2/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/rishab/.gradle/caches/8.12/transforms/33c4fd3381e9f0a3eb271b4d2663edee/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/e9144c274f5b3b672cdf503e07e11a6d/transformed/appcompat-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/2faa4a5a8f65d2074b8b142ea0995b25/transformed/recyclerview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/d4377412b56f17c11bdfeba898514a8c/transformed/legacy-support-core-ui-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/4edc0c13786e552d7ceb70d37e2fc4dd/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/427dcc372ca21558c02146db5909e9df/transformed/jetified-window-1.2.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.window:window-java:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/6a3d5f009f648f4dd7d045955afea57a/transformed/jetified-window-java-1.2.0/AndroidManifest.xml:17:1-21:12
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/7c695a34e655b62013163e6a282da019/transformed/jetified-appcompat-resources-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/84e003a27c6a758ba4f74c1ec64a69a8/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] /Users/rishab/.gradle/caches/8.12/transforms/7a6706fa4226b63fcb6e5ac60cdc1112/transformed/jetified-fragment-ktx-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.7.1] /Users/rishab/.gradle/caches/8.12/transforms/b0c0ee43759d55d4182c1a5b64a4bdc8/transformed/fragment-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.8.1] /Users/rishab/.gradle/caches/8.12/transforms/5db3e25ca9ee87d40936ae57084398d6/transformed/jetified-activity-ktx-1.8.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.1] /Users/rishab/.gradle/caches/8.12/transforms/47b0e5820460140537a4b8d42694ced1/transformed/jetified-activity-1.8.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/f824a9e7f952c42ddcbc9cf3d479169d/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/a28abedcc9d98c63e9caafe7a3e65419/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/e546e9d132f98d143db1e1975acfbd4d/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/7159cf16b87b546d9ba1dac91d3ae760/transformed/coordinatorlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/rishab/.gradle/caches/8.12/transforms/0c42863ca7a11164f0d1644199dc5f11/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.4.1] /Users/rishab/.gradle/caches/8.12/transforms/cfbd561278d89059b4a15711ac2a73d2/transformed/transition-1.4.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/rishab/.gradle/caches/8.12/transforms/77ab0cad323c4e051b6fa5ea74049c9d/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] /Users/rishab/.gradle/caches/8.12/transforms/9747074b74bb05ac5337a5163ccb2d79/transformed/jetified-ads-adservices-java-1.0.0-beta05/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/ebdf005d267290f85f268a4acb5c2c5f/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/218bb48153cc2494d0ab7945c64623cd/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/177735652ebdf45a61f49f166b235458/transformed/jetified-lifecycle-service-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/5a099b0a3cb9a26a1b62ea2f946f5001/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/d86ba38f159907dd68a1432e0c2dcafa/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/38c83050b23d9b6c0459ca8825a285bb/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/b50b66dae1fe5a3ed19e0159374bbe9a/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/rishab/.gradle/caches/8.12/transforms/fdc750e4150cd818896015e546cd2b76/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/rishab/.gradle/caches/8.12/transforms/d7d94540c4d6a9a5a951d296dfca1df1/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/9059850c920a8532e5edcf18c31383cd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/0355db476aeeddf00b0e89abf1f66481/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/446ec577527e9cef75bf7a01b79958c2/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/deddac48c31a9a01d8d260441c889144/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/rishab/.gradle/caches/8.12/transforms/3a801d0277e831584d35f631e877fa07/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/rishab/.gradle/caches/8.12/transforms/324e94df2b77b6cc491f375f1d59d32f/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/e4e8708cac53020c95f1c4cff337e5a5/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/399612d7600dae3c37ac3bbe66c88292/transformed/asynclayoutinflater-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.3] /Users/rishab/.gradle/caches/8.12/transforms/0ebcae76836b2276ee874af504bd2916/transformed/jetified-datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.3] /Users/rishab/.gradle/caches/8.12/transforms/998e3ec1e9adecec65cdef58e0a405c2/transformed/jetified-datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-android:1.1.3] /Users/rishab/.gradle/caches/8.12/transforms/acf40fffe83ff8ff96449c730b4096e7/transformed/jetified-datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/rishab/.gradle/caches/8.12/transforms/2ba2d562a77ffb4d04efdd01fd71a6ee/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/ebf21d0ca1b7525b7e2cfb369dc046cf/transformed/jetified-tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/be9c31f5a5ec6b317c276043f3ae3fb8/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/rishab/.gradle/caches/8.12/transforms/416aa21949bc69197f91216341411f56/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/375ed9c3bd67f74eb3da4b2eb05082c3/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.room:room-runtime:2.2.5] /Users/rishab/.gradle/caches/8.12/transforms/0fcebc7d807b305775bb4db3614bdcdd/transformed/room-runtime-2.2.5/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/rishab/.gradle/caches/8.12/transforms/cd61d9c5ddb49112832a47d8e78114a2/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.1.0] /Users/rishab/.gradle/caches/8.12/transforms/a466ad4ceb9584ada3dd0c5c8c3ed7c0/transformed/sqlite-framework-2.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.sqlite:sqlite:2.1.0] /Users/rishab/.gradle/caches/8.12/transforms/f22aeaacf26b35de3b473a362066af43/transformed/sqlite-2.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window.extensions.core:core:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/90bc80b427b7f740fee1a02c102b15dc/transformed/jetified-core-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/1b72f891040c08e822d289670b6bb403/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/926d84417defef1a5582897626f19152/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/ada46dba8c176ecba485db0fff2b6313/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/rishab/.gradle/caches/8.12/transforms/5891a894e09f52464ec7de1430642bc5/transformed/jetified-annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.5] /Users/rishab/.gradle/caches/8.12/transforms/8e15107e6556bd1ececa7193f35b3303/transformed/jetified-relinker-1.4.5/AndroidManifest.xml:2:1-7:12
+	package
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:2:5-33
+		INJECTED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:4:5-66
+MERGED from [:google_mobile_ads] /Users/rishab/Downloads/aanavandi 6/build/google_mobile_ads/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:7:5-67
+MERGED from [:google_mobile_ads] /Users/rishab/Downloads/aanavandi 6/build/google_mobile_ads/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/adedcdf14fc2ab68dd217e5db8bf6daa/transformed/jetified-play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/adedcdf14fc2ab68dd217e5db8bf6daa/transformed/jetified-play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:23:5-67
+	android:name
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:4:22-64
+application
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:7:5-64:19
+INJECTED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:7:5-64:19
+MERGED from [:google_mobile_ads] /Users/rishab/Downloads/aanavandi 6/build/google_mobile_ads/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:9:5-13:19
+MERGED from [:google_mobile_ads] /Users/rishab/Downloads/aanavandi 6/build/google_mobile_ads/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:9:5-13:19
+MERGED from [:url_launcher_android] /Users/rishab/Downloads/aanavandi 6/build/url_launcher_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:7:5-12:19
+MERGED from [:url_launcher_android] /Users/rishab/Downloads/aanavandi 6/build/url_launcher_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:7:5-12:19
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/rishab/.gradle/caches/8.12/transforms/994b732f81ae25294f74d9aa9f684747/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/rishab/.gradle/caches/8.12/transforms/994b732f81ae25294f74d9aa9f684747/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:70:5-113:19
+MERGED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:70:5-113:19
+MERGED from [com.google.android.gms:play-services-ads-base:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/9eed6593084602e3925e4d28b8bac1ce/transformed/jetified-play-services-ads-base-24.1.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-ads-base:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/9eed6593084602e3925e4d28b8bac1ce/transformed/jetified-play-services-ads-base-24.1.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/637bb9b6769570717361d3ac9d135592/transformed/jetified-play-services-ads-identifier-18.0.0/AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/637bb9b6769570717361d3ac9d135592/transformed/jetified-play-services-ads-identifier-18.0.0/AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] /Users/rishab/.gradle/caches/8.12/transforms/b06ad9145e37458443798b40ea97695e/transformed/jetified-play-services-appset-16.0.1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] /Users/rishab/.gradle/caches/8.12/transforms/b06ad9145e37458443798b40ea97695e/transformed/jetified-play-services-appset-16.0.1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-base:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/d9a3530e594b774691fba01ed64e8704/transformed/jetified-play-services-base-18.0.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/d9a3530e594b774691fba01ed64e8704/transformed/jetified-play-services-base-18.0.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/rishab/.gradle/caches/8.12/transforms/935372e52e4b8ca52af20df9f3e54032/transformed/jetified-play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/rishab/.gradle/caches/8.12/transforms/935372e52e4b8ca52af20df9f3e54032/transformed/jetified-play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/a86e0bdb89f1293ecfb569beb6ed7418/transformed/jetified-play-services-measurement-base-20.1.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/a86e0bdb89f1293ecfb569beb6ed7418/transformed/jetified-play-services-measurement-base-20.1.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/rishab/.gradle/caches/8.12/transforms/33c4fd3381e9f0a3eb271b4d2663edee/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/rishab/.gradle/caches/8.12/transforms/33c4fd3381e9f0a3eb271b4d2663edee/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.window:window:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/427dcc372ca21558c02146db5909e9df/transformed/jetified-window-1.2.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/427dcc372ca21558c02146db5909e9df/transformed/jetified-window-1.2.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:30:5-143:19
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:30:5-143:19
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/rishab/.gradle/caches/8.12/transforms/77ab0cad323c4e051b6fa5ea74049c9d/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/rishab/.gradle/caches/8.12/transforms/77ab0cad323c4e051b6fa5ea74049c9d/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/9059850c920a8532e5edcf18c31383cd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/9059850c920a8532e5edcf18c31383cd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/rishab/.gradle/caches/8.12/transforms/2ba2d562a77ffb4d04efdd01fd71a6ee/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/rishab/.gradle/caches/8.12/transforms/2ba2d562a77ffb4d04efdd01fd71a6ee/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/rishab/.gradle/caches/8.12/transforms/416aa21949bc69197f91216341411f56/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/rishab/.gradle/caches/8.12/transforms/416aa21949bc69197f91216341411f56/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.room:room-runtime:2.2.5] /Users/rishab/.gradle/caches/8.12/transforms/0fcebc7d807b305775bb4db3614bdcdd/transformed/room-runtime-2.2.5/AndroidManifest.xml:24:5-29:19
+MERGED from [androidx.room:room-runtime:2.2.5] /Users/rishab/.gradle/caches/8.12/transforms/0fcebc7d807b305775bb4db3614bdcdd/transformed/room-runtime-2.2.5/AndroidManifest.xml:24:5-29:19
+	android:extractNativeLibs
+		INJECTED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml
+	android:requestLegacyExternalStorage
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:11:9-52
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:8:9-34
+	android:icon
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:10:9-43
+	tools:replace
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:9:9-38
+activity#aanavandi.services.MainActivity
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:13:9-51:20
+	android:launchMode
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:16:13-43
+	android:hardwareAccelerated
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:19:13-47
+	android:windowSoftInputMode
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:20:13-55
+	android:exported
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:15:13-36
+	android:configChanges
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:18:13-163
+	android:theme
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:17:13-47
+	android:name
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:14:13-41
+meta-data#io.flutter.embedding.android.NormalTheme
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:25:13-28:17
+	android:resource
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:27:15-52
+	android:name
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:26:15-70
+meta-data#io.flutter.embedding.android.SplashScreenDrawable
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:34:13-37:17
+	android:resource
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:36:15-61
+	android:name
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:35:15-79
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:38:13-41:29
+action#android.intent.action.MAIN
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:39:17-68
+	android:name
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:39:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:40:17-76
+	android:name
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:40:27-74
+meta-data#flutter_deeplinking_enabled
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:43:13-90
+	android:value
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:43:67-87
+	android:name
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:43:24-66
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:aanavandi.com+data:scheme:aanavandi
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:44:13-49:29
+	android:autoVerify
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:44:28-53
+action#android.intent.action.VIEW
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:45:17-69
+	android:name
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:45:25-66
+category#android.intent.category.DEFAULT
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:46:17-76
+	android:name
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:46:27-73
+category#android.intent.category.BROWSABLE
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:47:17-78
+	android:name
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:47:27-75
+data
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:48:17-81
+	android:host
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:48:50-78
+	android:scheme
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:48:23-49
+meta-data#flutterEmbedding
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:55:9-57:33
+	android:value
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:57:13-30
+	android:name
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:56:13-44
+meta-data#com.google.android.gms.ads.APPLICATION_ID
+ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:59:9-61:69
+	android:value
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:61:13-67
+	android:name
+		ADDED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml:60:13-69
+uses-sdk
+INJECTED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml
+INJECTED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml
+MERGED from [:google_mobile_ads] /Users/rishab/Downloads/aanavandi 6/build/google_mobile_ads/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [:google_mobile_ads] /Users/rishab/Downloads/aanavandi 6/build/google_mobile_ads/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [:path_provider_android] /Users/rishab/Downloads/aanavandi 6/build/path_provider_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [:path_provider_android] /Users/rishab/Downloads/aanavandi 6/build/path_provider_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [:shared_preferences_android] /Users/rishab/Downloads/aanavandi 6/build/shared_preferences_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [:shared_preferences_android] /Users/rishab/Downloads/aanavandi 6/build/shared_preferences_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [:sqflite] /Users/rishab/Downloads/aanavandi 6/build/sqflite/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [:sqflite] /Users/rishab/Downloads/aanavandi 6/build/sqflite/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [:url_launcher_android] /Users/rishab/Downloads/aanavandi 6/build/url_launcher_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [:url_launcher_android] /Users/rishab/Downloads/aanavandi 6/build/url_launcher_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [:webview_flutter_android] /Users/rishab/Downloads/aanavandi 6/build/webview_flutter_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [:webview_flutter_android] /Users/rishab/Downloads/aanavandi 6/build/webview_flutter_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-ads:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/18b06a53d4a09cab6e47b355099123fe/transformed/jetified-play-services-ads-24.1.0/AndroidManifest.xml:21:5-23:52
+MERGED from [com.google.android.gms:play-services-ads:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/18b06a53d4a09cab6e47b355099123fe/transformed/jetified-play-services-ads-24.1.0/AndroidManifest.xml:21:5-23:52
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/rishab/.gradle/caches/8.12/transforms/994b732f81ae25294f74d9aa9f684747/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/rishab/.gradle/caches/8.12/transforms/994b732f81ae25294f74d9aa9f684747/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.preference:preference:1.2.1] /Users/rishab/.gradle/caches/8.12/transforms/1835880de2c1d24ca3e1a6479813cb6a/transformed/preference-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference:1.2.1] /Users/rishab/.gradle/caches/8.12/transforms/1835880de2c1d24ca3e1a6479813cb6a/transformed/preference-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.browser:browser:1.8.0] /Users/rishab/.gradle/caches/8.12/transforms/f1fa48d1ee44c21324d43801f9370a3a/transformed/browser-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.browser:browser:1.8.0] /Users/rishab/.gradle/caches/8.12/transforms/f1fa48d1ee44c21324d43801f9370a3a/transformed/browser-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.webkit:webkit:1.14.0] /Users/rishab/.gradle/caches/8.12/transforms/ee9e78da340cbdb33ed3d48d5a0c585a/transformed/webkit-1.14.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.webkit:webkit:1.14.0] /Users/rishab/.gradle/caches/8.12/transforms/ee9e78da340cbdb33ed3d48d5a0c585a/transformed/webkit-1.14.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.ump:user-messaging-platform:3.2.0] /Users/rishab/.gradle/caches/8.12/transforms/b023d1db5764f28c862b81158e2ddf87/transformed/jetified-user-messaging-platform-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.ump:user-messaging-platform:3.2.0] /Users/rishab/.gradle/caches/8.12/transforms/b023d1db5764f28c862b81158e2ddf87/transformed/jetified-user-messaging-platform-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-ads-base:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/9eed6593084602e3925e4d28b8bac1ce/transformed/jetified-play-services-ads-base-24.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-ads-base:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/9eed6593084602e3925e4d28b8bac1ce/transformed/jetified-play-services-ads-base-24.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/637bb9b6769570717361d3ac9d135592/transformed/jetified-play-services-ads-identifier-18.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/637bb9b6769570717361d3ac9d135592/transformed/jetified-play-services-ads-identifier-18.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] /Users/rishab/.gradle/caches/8.12/transforms/b06ad9145e37458443798b40ea97695e/transformed/jetified-play-services-appset-16.0.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] /Users/rishab/.gradle/caches/8.12/transforms/b06ad9145e37458443798b40ea97695e/transformed/jetified-play-services-appset-16.0.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/d9a3530e594b774691fba01ed64e8704/transformed/jetified-play-services-base-18.0.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/d9a3530e594b774691fba01ed64e8704/transformed/jetified-play-services-base-18.0.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/rishab/.gradle/caches/8.12/transforms/935372e52e4b8ca52af20df9f3e54032/transformed/jetified-play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/rishab/.gradle/caches/8.12/transforms/935372e52e4b8ca52af20df9f3e54032/transformed/jetified-play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/adedcdf14fc2ab68dd217e5db8bf6daa/transformed/jetified-play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/adedcdf14fc2ab68dd217e5db8bf6daa/transformed/jetified-play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/a86e0bdb89f1293ecfb569beb6ed7418/transformed/jetified-play-services-measurement-base-20.1.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/a86e0bdb89f1293ecfb569beb6ed7418/transformed/jetified-play-services-measurement-base-20.1.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/rishab/.gradle/caches/8.12/transforms/33c4fd3381e9f0a3eb271b4d2663edee/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/rishab/.gradle/caches/8.12/transforms/33c4fd3381e9f0a3eb271b4d2663edee/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [androidx.appcompat:appcompat:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/e9144c274f5b3b672cdf503e07e11a6d/transformed/appcompat-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/e9144c274f5b3b672cdf503e07e11a6d/transformed/appcompat-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/2faa4a5a8f65d2074b8b142ea0995b25/transformed/recyclerview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/2faa4a5a8f65d2074b8b142ea0995b25/transformed/recyclerview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/d4377412b56f17c11bdfeba898514a8c/transformed/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/d4377412b56f17c11bdfeba898514a8c/transformed/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/4edc0c13786e552d7ceb70d37e2fc4dd/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/4edc0c13786e552d7ceb70d37e2fc4dd/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/427dcc372ca21558c02146db5909e9df/transformed/jetified-window-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/427dcc372ca21558c02146db5909e9df/transformed/jetified-window-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window-java:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/6a3d5f009f648f4dd7d045955afea57a/transformed/jetified-window-java-1.2.0/AndroidManifest.xml:19:5-44
+MERGED from [androidx.window:window-java:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/6a3d5f009f648f4dd7d045955afea57a/transformed/jetified-window-java-1.2.0/AndroidManifest.xml:19:5-44
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/7c695a34e655b62013163e6a282da019/transformed/jetified-appcompat-resources-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/7c695a34e655b62013163e6a282da019/transformed/jetified-appcompat-resources-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/84e003a27c6a758ba4f74c1ec64a69a8/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/84e003a27c6a758ba4f74c1ec64a69a8/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] /Users/rishab/.gradle/caches/8.12/transforms/7a6706fa4226b63fcb6e5ac60cdc1112/transformed/jetified-fragment-ktx-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] /Users/rishab/.gradle/caches/8.12/transforms/7a6706fa4226b63fcb6e5ac60cdc1112/transformed/jetified-fragment-ktx-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.7.1] /Users/rishab/.gradle/caches/8.12/transforms/b0c0ee43759d55d4182c1a5b64a4bdc8/transformed/fragment-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.7.1] /Users/rishab/.gradle/caches/8.12/transforms/b0c0ee43759d55d4182c1a5b64a4bdc8/transformed/fragment-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.1] /Users/rishab/.gradle/caches/8.12/transforms/5db3e25ca9ee87d40936ae57084398d6/transformed/jetified-activity-ktx-1.8.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.1] /Users/rishab/.gradle/caches/8.12/transforms/5db3e25ca9ee87d40936ae57084398d6/transformed/jetified-activity-ktx-1.8.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.1] /Users/rishab/.gradle/caches/8.12/transforms/47b0e5820460140537a4b8d42694ced1/transformed/jetified-activity-1.8.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.1] /Users/rishab/.gradle/caches/8.12/transforms/47b0e5820460140537a4b8d42694ced1/transformed/jetified-activity-1.8.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/f824a9e7f952c42ddcbc9cf3d479169d/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/f824a9e7f952c42ddcbc9cf3d479169d/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/a28abedcc9d98c63e9caafe7a3e65419/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/a28abedcc9d98c63e9caafe7a3e65419/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/e546e9d132f98d143db1e1975acfbd4d/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/e546e9d132f98d143db1e1975acfbd4d/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/7159cf16b87b546d9ba1dac91d3ae760/transformed/coordinatorlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/7159cf16b87b546d9ba1dac91d3ae760/transformed/coordinatorlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/rishab/.gradle/caches/8.12/transforms/0c42863ca7a11164f0d1644199dc5f11/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/rishab/.gradle/caches/8.12/transforms/0c42863ca7a11164f0d1644199dc5f11/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] /Users/rishab/.gradle/caches/8.12/transforms/cfbd561278d89059b4a15711ac2a73d2/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] /Users/rishab/.gradle/caches/8.12/transforms/cfbd561278d89059b4a15711ac2a73d2/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/rishab/.gradle/caches/8.12/transforms/77ab0cad323c4e051b6fa5ea74049c9d/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:20:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/rishab/.gradle/caches/8.12/transforms/77ab0cad323c4e051b6fa5ea74049c9d/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:20:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] /Users/rishab/.gradle/caches/8.12/transforms/9747074b74bb05ac5337a5163ccb2d79/transformed/jetified-ads-adservices-java-1.0.0-beta05/AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] /Users/rishab/.gradle/caches/8.12/transforms/9747074b74bb05ac5337a5163ccb2d79/transformed/jetified-ads-adservices-java-1.0.0-beta05/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/ebdf005d267290f85f268a4acb5c2c5f/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/ebdf005d267290f85f268a4acb5c2c5f/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/218bb48153cc2494d0ab7945c64623cd/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/218bb48153cc2494d0ab7945c64623cd/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/177735652ebdf45a61f49f166b235458/transformed/jetified-lifecycle-service-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/177735652ebdf45a61f49f166b235458/transformed/jetified-lifecycle-service-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/5a099b0a3cb9a26a1b62ea2f946f5001/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/5a099b0a3cb9a26a1b62ea2f946f5001/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/d86ba38f159907dd68a1432e0c2dcafa/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/d86ba38f159907dd68a1432e0c2dcafa/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/38c83050b23d9b6c0459ca8825a285bb/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/38c83050b23d9b6c0459ca8825a285bb/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/b50b66dae1fe5a3ed19e0159374bbe9a/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/b50b66dae1fe5a3ed19e0159374bbe9a/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/rishab/.gradle/caches/8.12/transforms/fdc750e4150cd818896015e546cd2b76/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/rishab/.gradle/caches/8.12/transforms/fdc750e4150cd818896015e546cd2b76/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/rishab/.gradle/caches/8.12/transforms/d7d94540c4d6a9a5a951d296dfca1df1/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/rishab/.gradle/caches/8.12/transforms/d7d94540c4d6a9a5a951d296dfca1df1/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/9059850c920a8532e5edcf18c31383cd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/9059850c920a8532e5edcf18c31383cd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/0355db476aeeddf00b0e89abf1f66481/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/0355db476aeeddf00b0e89abf1f66481/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/446ec577527e9cef75bf7a01b79958c2/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/446ec577527e9cef75bf7a01b79958c2/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/deddac48c31a9a01d8d260441c889144/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/deddac48c31a9a01d8d260441c889144/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/rishab/.gradle/caches/8.12/transforms/3a801d0277e831584d35f631e877fa07/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/rishab/.gradle/caches/8.12/transforms/3a801d0277e831584d35f631e877fa07/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/rishab/.gradle/caches/8.12/transforms/324e94df2b77b6cc491f375f1d59d32f/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/rishab/.gradle/caches/8.12/transforms/324e94df2b77b6cc491f375f1d59d32f/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/e4e8708cac53020c95f1c4cff337e5a5/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/e4e8708cac53020c95f1c4cff337e5a5/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/399612d7600dae3c37ac3bbe66c88292/transformed/asynclayoutinflater-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/399612d7600dae3c37ac3bbe66c88292/transformed/asynclayoutinflater-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.3] /Users/rishab/.gradle/caches/8.12/transforms/0ebcae76836b2276ee874af504bd2916/transformed/jetified-datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.3] /Users/rishab/.gradle/caches/8.12/transforms/0ebcae76836b2276ee874af504bd2916/transformed/jetified-datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.3] /Users/rishab/.gradle/caches/8.12/transforms/998e3ec1e9adecec65cdef58e0a405c2/transformed/jetified-datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.3] /Users/rishab/.gradle/caches/8.12/transforms/998e3ec1e9adecec65cdef58e0a405c2/transformed/jetified-datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.3] /Users/rishab/.gradle/caches/8.12/transforms/acf40fffe83ff8ff96449c730b4096e7/transformed/jetified-datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.3] /Users/rishab/.gradle/caches/8.12/transforms/acf40fffe83ff8ff96449c730b4096e7/transformed/jetified-datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/rishab/.gradle/caches/8.12/transforms/2ba2d562a77ffb4d04efdd01fd71a6ee/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/rishab/.gradle/caches/8.12/transforms/2ba2d562a77ffb4d04efdd01fd71a6ee/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/ebf21d0ca1b7525b7e2cfb369dc046cf/transformed/jetified-tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/ebf21d0ca1b7525b7e2cfb369dc046cf/transformed/jetified-tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/be9c31f5a5ec6b317c276043f3ae3fb8/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/be9c31f5a5ec6b317c276043f3ae3fb8/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/rishab/.gradle/caches/8.12/transforms/416aa21949bc69197f91216341411f56/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/rishab/.gradle/caches/8.12/transforms/416aa21949bc69197f91216341411f56/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/375ed9c3bd67f74eb3da4b2eb05082c3/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/375ed9c3bd67f74eb3da4b2eb05082c3/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-runtime:2.2.5] /Users/rishab/.gradle/caches/8.12/transforms/0fcebc7d807b305775bb4db3614bdcdd/transformed/room-runtime-2.2.5/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.room:room-runtime:2.2.5] /Users/rishab/.gradle/caches/8.12/transforms/0fcebc7d807b305775bb4db3614bdcdd/transformed/room-runtime-2.2.5/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/rishab/.gradle/caches/8.12/transforms/cd61d9c5ddb49112832a47d8e78114a2/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/rishab/.gradle/caches/8.12/transforms/cd61d9c5ddb49112832a47d8e78114a2/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.1.0] /Users/rishab/.gradle/caches/8.12/transforms/a466ad4ceb9584ada3dd0c5c8c3ed7c0/transformed/sqlite-framework-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework:2.1.0] /Users/rishab/.gradle/caches/8.12/transforms/a466ad4ceb9584ada3dd0c5c8c3ed7c0/transformed/sqlite-framework-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite:2.1.0] /Users/rishab/.gradle/caches/8.12/transforms/f22aeaacf26b35de3b473a362066af43/transformed/sqlite-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite:2.1.0] /Users/rishab/.gradle/caches/8.12/transforms/f22aeaacf26b35de3b473a362066af43/transformed/sqlite-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window.extensions.core:core:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/90bc80b427b7f740fee1a02c102b15dc/transformed/jetified-core-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window.extensions.core:core:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/90bc80b427b7f740fee1a02c102b15dc/transformed/jetified-core-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/1b72f891040c08e822d289670b6bb403/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/1b72f891040c08e822d289670b6bb403/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/926d84417defef1a5582897626f19152/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/926d84417defef1a5582897626f19152/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/ada46dba8c176ecba485db0fff2b6313/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/rishab/.gradle/caches/8.12/transforms/ada46dba8c176ecba485db0fff2b6313/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/rishab/.gradle/caches/8.12/transforms/5891a894e09f52464ec7de1430642bc5/transformed/jetified-annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/rishab/.gradle/caches/8.12/transforms/5891a894e09f52464ec7de1430642bc5/transformed/jetified-annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.5] /Users/rishab/.gradle/caches/8.12/transforms/8e15107e6556bd1ececa7193f35b3303/transformed/jetified-relinker-1.4.5/AndroidManifest.xml:5:5-43
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.5] /Users/rishab/.gradle/caches/8.12/transforms/8e15107e6556bd1ececa7193f35b3303/transformed/jetified-relinker-1.4.5/AndroidManifest.xml:5:5-43
+	tools:overrideLibrary
+		ADDED from [com.google.android.gms:play-services-ads:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/18b06a53d4a09cab6e47b355099123fe/transformed/jetified-play-services-ads-24.1.0/AndroidManifest.xml:23:9-49
+	android:targetSdkVersion
+		INJECTED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/rishab/Downloads/aanavandi 6/android/app/src/main/AndroidManifest.xml
+meta-data#io.flutter.embedded_views_preview
+ADDED from [:google_mobile_ads] /Users/rishab/Downloads/aanavandi 6/build/google_mobile_ads/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:10:9-12:36
+	android:value
+		ADDED from [:google_mobile_ads] /Users/rishab/Downloads/aanavandi 6/build/google_mobile_ads/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:12:13-33
+	android:name
+		ADDED from [:google_mobile_ads] /Users/rishab/Downloads/aanavandi 6/build/google_mobile_ads/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:11:13-61
+activity#io.flutter.plugins.urllauncher.WebViewActivity
+ADDED from [:url_launcher_android] /Users/rishab/Downloads/aanavandi 6/build/url_launcher_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:8:9-11:74
+	android:exported
+		ADDED from [:url_launcher_android] /Users/rishab/Downloads/aanavandi 6/build/url_launcher_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:10:13-37
+	android:theme
+		ADDED from [:url_launcher_android] /Users/rishab/Downloads/aanavandi 6/build/url_launcher_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:11:13-71
+	android:name
+		ADDED from [:url_launcher_android] /Users/rishab/Downloads/aanavandi 6/build/url_launcher_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:9:13-74
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/adedcdf14fc2ab68dd217e5db8bf6daa/transformed/jetified-play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/adedcdf14fc2ab68dd217e5db8bf6daa/transformed/jetified-play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:24:5-79
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:26:5-79
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:25:22-76
+uses-permission#com.google.android.gms.permission.AD_ID
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/637bb9b6769570717361d3ac9d135592/transformed/jetified-play-services-ads-identifier-18.0.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/637bb9b6769570717361d3ac9d135592/transformed/jetified-play-services-ads-identifier-18.0.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/adedcdf14fc2ab68dd217e5db8bf6daa/transformed/jetified-play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/adedcdf14fc2ab68dd217e5db8bf6daa/transformed/jetified-play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:26:22-76
+uses-permission#android.permission.ACCESS_ADSERVICES_AD_ID
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:27:5-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:27:22-79
+uses-permission#android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:28:5-88
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:28:22-85
+uses-permission#android.permission.ACCESS_ADSERVICES_TOPICS
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:29:5-83
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:29:22-80
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:30:5-32:31
+REJECTED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:27:5-81
+	tools:node
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:32:9-28
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:31:9-65
+queries
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:35:5-68:15
+intent#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+data:scheme:https
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:38:9-44:18
+intent#action:name:android.support.customtabs.action.CustomTabsService
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:47:9-49:18
+action#android.support.customtabs.action.CustomTabsService
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:48:13-90
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:48:21-87
+intent#action:name:android.intent.action.INSERT+data:mimeType:vnd.android.cursor.dir/event
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:52:9-56:18
+action#android.intent.action.INSERT
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:53:13-67
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:53:21-64
+intent#action:name:android.intent.action.VIEW+data:scheme:sms
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:57:9-61:18
+intent#action:name:android.intent.action.DIAL+data:path:tel:
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:62:9-66:18
+action#android.intent.action.DIAL
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:63:13-65
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:63:21-62
+activity#com.google.android.gms.ads.AdActivity
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:73:9-78:43
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:76:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:78:13-40
+	android:configChanges
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:75:13-122
+	android:theme
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:77:13-61
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:74:13-65
+provider#com.google.android.gms.ads.MobileAdsInitProvider
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:80:9-85:43
+	android:authorities
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:82:13-73
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:83:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:85:13-40
+	android:initOrder
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:84:13-36
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:81:13-76
+service#com.google.android.gms.ads.AdService
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:87:9-91:43
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:89:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:90:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:91:13-40
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:88:13-64
+activity#com.google.android.gms.ads.OutOfContextTestingActivity
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:93:9-97:43
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:96:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:97:13-40
+	android:configChanges
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:95:13-122
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:94:13-82
+activity#com.google.android.gms.ads.NotificationHandlerActivity
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:98:9-105:43
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:100:13-46
+	android:launchMode
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:102:13-44
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:101:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:105:13-40
+	android:theme
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:104:13-72
+	android:taskAffinity
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:103:13-36
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:99:13-82
+meta-data#com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:107:9-109:36
+	android:value
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:109:13-33
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:108:13-79
+meta-data#com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION
+ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:110:9-112:36
+	android:value
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:112:13-33
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:24.1.0] /Users/rishab/.gradle/caches/8.12/transforms/e837c9f917ef889571525f1079de471e/transformed/jetified-play-services-ads-api-24.1.0/AndroidManifest.xml:111:13-83
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/d9a3530e594b774691fba01ed64e8704/transformed/jetified-play-services-base-18.0.0/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/d9a3530e594b774691fba01ed64e8704/transformed/jetified-play-services-base-18.0.0/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/d9a3530e594b774691fba01ed64e8704/transformed/jetified-play-services-base-18.0.0/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.0] /Users/rishab/.gradle/caches/8.12/transforms/d9a3530e594b774691fba01ed64e8704/transformed/jetified-play-services-base-18.0.0/AndroidManifest.xml:20:19-85
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/adedcdf14fc2ab68dd217e5db8bf6daa/transformed/jetified-play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:25:5-68
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:25:5-68
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:25:5-68
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/rishab/.gradle/caches/8.12/transforms/adedcdf14fc2ab68dd217e5db8bf6daa/transformed/jetified-play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:25:22-65
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] /Users/rishab/.gradle/caches/8.12/transforms/33c4fd3381e9f0a3eb271b4d2663edee/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /Users/rishab/.gradle/caches/8.12/transforms/33c4fd3381e9f0a3eb271b4d2663edee/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /Users/rishab/.gradle/caches/8.12/transforms/33c4fd3381e9f0a3eb271b4d2663edee/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/427dcc372ca21558c02146db5909e9df/transformed/jetified-window-1.2.0/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/427dcc372ca21558c02146db5909e9df/transformed/jetified-window-1.2.0/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/427dcc372ca21558c02146db5909e9df/transformed/jetified-window-1.2.0/AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/427dcc372ca21558c02146db5909e9df/transformed/jetified-window-1.2.0/AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/427dcc372ca21558c02146db5909e9df/transformed/jetified-window-1.2.0/AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.2.0] /Users/rishab/.gradle/caches/8.12/transforms/427dcc372ca21558c02146db5909e9df/transformed/jetified-window-1.2.0/AndroidManifest.xml:27:13-51
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:28:5-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:28:22-74
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:31:9-39:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/9059850c920a8532e5edcf18c31383cd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/9059850c920a8532e5edcf18c31383cd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/rishab/.gradle/caches/8.12/transforms/2ba2d562a77ffb4d04efdd01fd71a6ee/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/rishab/.gradle/caches/8.12/transforms/2ba2d562a77ffb4d04efdd01fd71a6ee/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:35:13-31
+	android:authorities
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:33:13-68
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:32:13-67
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:36:13-38:52
+	android:value
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:38:17-49
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:37:17-68
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:41:9-46:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:44:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:45:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:46:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:43:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:42:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:47:9-53:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:50:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:51:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:52:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:53:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:49:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:48:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:54:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:57:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:58:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:56:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:55:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:116:13-120:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:117:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:117:25-76
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/24bd063cae0ff0bce0f7e16a9f7e30c6/transformed/work-runtime-2.7.0/AndroidManifest.xml:140:25-85
+uses-library#android.ext.adservices
+ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/rishab/.gradle/caches/8.12/transforms/77ab0cad323c4e051b6fa5ea74049c9d/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/rishab/.gradle/caches/8.12/transforms/77ab0cad323c4e051b6fa5ea74049c9d/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/rishab/.gradle/caches/8.12/transforms/77ab0cad323c4e051b6fa5ea74049c9d/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:24:13-50
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/9059850c920a8532e5edcf18c31383cd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/9059850c920a8532e5edcf18c31383cd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/rishab/.gradle/caches/8.12/transforms/9059850c920a8532e5edcf18c31383cd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#aanavandi.services.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#aanavandi.services.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/rishab/.gradle/caches/8.12/transforms/33d8ee4ec83f90cf99aaa3c2e5f4e28e/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/rishab/.gradle/caches/8.12/transforms/4bc5d125bfb972b5e7833f14229462eb/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.2.5] /Users/rishab/.gradle/caches/8.12/transforms/0fcebc7d807b305775bb4db3614bdcdd/transformed/room-runtime-2.2.5/AndroidManifest.xml:25:9-28:40
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.2.5] /Users/rishab/.gradle/caches/8.12/transforms/0fcebc7d807b305775bb4db3614bdcdd/transformed/room-runtime-2.2.5/AndroidManifest.xml:28:13-37
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.2.5] /Users/rishab/.gradle/caches/8.12/transforms/0fcebc7d807b305775bb4db3614bdcdd/transformed/room-runtime-2.2.5/AndroidManifest.xml:27:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.2.5] /Users/rishab/.gradle/caches/8.12/transforms/0fcebc7d807b305775bb4db3614bdcdd/transformed/room-runtime-2.2.5/AndroidManifest.xml:26:13-74
